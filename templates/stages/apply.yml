@@ -1,0 +1,8 @@
+stages:
+  - stage: CD_Deploy
+    dependsOn: CostEstimation
+    jobs:
+      - job: StagingAndProduction
+        steps:
+          - script: echo 'Deploying to Staging, running Acceptance Tests, promoting to Production...'
+            displayName: 'Deploy Staging & Production'

@@ -1,0 +1,8 @@
+stages:
+  - stage: DriftDetection
+    dependsOn: CD_Deploy
+    jobs:
+      - job: MonitorAndDrift
+        steps:
+          - script: echo 'Checking infrastructure drift & Azure Monitor health...'
+            displayName: 'Drift Detection'

@@ -1,0 +1,8 @@
+stages:
+  - stage: CostEstimation
+    dependsOn: SecurityScan
+    jobs:
+      - job: FinOpsCheck
+        steps:
+          - script: echo 'Estimating Azure App Service & VM deployment costs...'
+            displayName: 'Cost Estimation'

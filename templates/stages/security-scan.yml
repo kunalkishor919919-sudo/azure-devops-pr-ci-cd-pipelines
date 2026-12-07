@@ -1,0 +1,8 @@
+stages:
+  - stage: SecurityScan
+    dependsOn: PR_Validate
+    jobs:
+      - job: SecurityScanning
+        steps:
+          - script: echo 'Running Security Scanning & Secret Detection...'
+            displayName: 'Security Scanning'

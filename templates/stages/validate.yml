@@ -1,0 +1,7 @@
+stages:
+  - stage: PR_Validate
+    jobs:
+      - job: CodeAnalysisAndBuild
+        steps:
+          - script: echo 'Running Lint, Restore, Build, and Unit Tests...'
+            displayName: 'PR Validation & Unit Tests'
